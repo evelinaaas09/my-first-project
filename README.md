@@ -1,7 +1,6 @@
 # Project Name
 
 > One sentence that says what your project does and who it's for.
-Mani sauc Evelīna un es mācos strādāt ar GitHub.
 
 ![Screenshot or demo GIF](docs/screenshot.png)
 
